@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root, [data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0a0d18; --surface: #111627; --raised: #171d33; --line: #252c47;
+  --fg: #e8eaf5; --muted: #969dbb; --primary: #7c5cf5; --primary-hover: #8d71f8;
+  --link: #a78bfa; --danger: #f87171; --ok: #34d399; --warn: #fbbf24;
+}
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f6f7fb; --surface: #ffffff; --raised: #eef0f8; --line: #dde0ee;
+  --fg: #141a2e; --muted: #5b6282; --primary: #6d43e8; --primary-hover: #5b34d1;
+  --link: #5b34d1; --danger: #c62828; --ok: #047857; --warn: #92600a;
+}
+@theme inline {
+  --color-bg: var(--bg); --color-surface: var(--surface); --color-raised: var(--raised);
+  --color-line: var(--line); --color-fg: var(--fg); --color-muted: var(--muted);
+  --color-primary: var(--primary); --color-primary-hover: var(--primary-hover);
+  --color-link: var(--link); --color-danger: var(--danger); --color-ok: var(--ok); --color-warn: var(--warn);
+  --color-electric: #3b82f6;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+}
+body { background: var(--bg); color: var(--fg); -webkit-font-smoothing: antialiased; }
+button, a, input, select, textarea, summary { transition: background-color .15s, border-color .15s, color .15s; }
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+html { scroll-behavior: smooth; }
+.md > * + * { margin-top: .7rem; }
+.md ul { list-style: disc; padding-left: 1.25rem; }
+.md ol { list-style: decimal; padding-left: 1.25rem; }
+.md h1, .md h2, .md h3 { font-weight: 600; }
+.md a { color: var(--link); text-decoration: underline; }
+.md pre { background: var(--bg); padding: .75rem; border-radius: .5rem; overflow-x: auto; font-size: .8rem; }
+.md code { font-size: .85em; }
+.md table { display: block; overflow-x: auto; border-collapse: collapse; }
+.md td, .md th { border: 1px solid var(--line); padding: .3rem .6rem; text-align: left; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
