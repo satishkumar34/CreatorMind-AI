@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CreatorMind AI
 
 **Create Smarter. Grow Faster.** An agentic content-creation app for Instagram, Facebook and YouTube creators.
@@ -74,3 +75,7 @@ secrets only on the server; errors never include provider details.
 ## Layout
 `frontend/src` (components, pages, layouts, services, hooks, types, styles) ·
 `backend/app` (api, core, models, schemas, services, prompts, database) · `backend/alembic` · `tests` · `docs`
+=======
+# CreatorMind-AI
+AI-powered content creation platform using React, FastAPI and Ollama.
+>>>>>>> a0291190acdc728df939e1fa762b6a5fa742bc9e
